@@ -16,9 +16,17 @@ const Tutoring = () => {
         <h1 className="text-5xl md:text-6xl font-mono font-bold text-black leading-tight mb-6">
           Hi 👋
         </h1>
-        <p className="text-xl font-sans text-gray-800 leading-relaxed max-w-2xl">
+        <p className="text-xl font-sans text-gray-800 leading-relaxed max-w-2xl mb-6">
           I'm Konrad, and I help ambitious IB students get the best out of their studies.
         </p>
+        <a
+          href={`https://wa.me/${WHATSAPP_NUMBER}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 px-8 py-4 bg-black text-white font-mono text-sm rounded-lg hover:bg-gray-800 transition-colors"
+        >
+          <MessageCircle size={18} /> message me on whatsapp
+        </a>
       </section>
 
       {/* Who I am */}
