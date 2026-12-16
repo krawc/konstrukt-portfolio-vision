@@ -51,6 +51,25 @@ export const projectsRaw = [
     ]
   },
   {
+    "id": 17,
+    "title": "ROJDA",
+    "description": "ROJDA – In Light of Memory is an exhibition by the human rights organization HÁWAR.help. It is part of the Yazidi Community Archive, supported by the German Federal Foreign Office, and presents Yazidi life before, during and after the 2014 genocide through photography and survivors' voices. Paul Bieri was the exhibition's main designer and shaped its overall design. My contribution was the web component for the exhibition's video showcase. I built it to present the video material within the exhibition's wider design.",
+    "description_html": "ROJDA – In Light of Memory is an exhibition by the human rights organization HÁWAR.help. It is part of the Yazidi Community Archive, supported by the German Federal Foreign Office, and presents Yazidi life before, during and after the 2014 genocide through photography and survivors' voices. Paul Bieri was the exhibition's main designer and shaped its overall design. My contribution was the web component for the exhibition's video showcase. I built it to present the video material within the exhibition's wider design.<br/><br/>Read more on hawar.help: <a href='https://www.hawar.help/en/rojda-exhibition/' target='_blank' rel='noopener noreferrer'>https://www.hawar.help/en/rojda-exhibition/</a>",
+    "type": ["web", "culture"],
+    "year": "2025",
+    "links": [
+      {
+        "title": "ROJDA EXHIBITION",
+        "btnText": "READ MORE ON HAWAR.HELP",
+        "url": "https://www.hawar.help/en/rojda-exhibition/",
+        "img": "https://nbujwalvdcjefepwnyky.supabase.co/storage/v1/object/public/assets/images/64.png"
+      }
+    ],
+    "images": [
+      "https://nbujwalvdcjefepwnyky.supabase.co/storage/v1/object/public/assets/images/64.png"
+    ]
+  },
+  {
     "id": 16,
     "title": "Day Player Pro",
     "description": "Day Player Pro · Realtime Acting Coach is a full-stack prototype that reimagines the traditional acting partner as an AI-powered, voice-driven rehearsal companion. Built with React, TypeScript, Supabase Edge Functions, and OpenAI’s gpt-4o-realtime model, the app allows actors to upload a scene, refine a coaching prompt, and receive spoken feedback in real time through a secure WebRTC session. By minting ephemeral tokens server-side, the architecture keeps API keys off the client while enabling low-latency audio streaming and live transcript logs. An optional Agentic Mode integrates ElevenLabs for a dynamic “scene partner” experience, complete with contextual script awareness and conversational turn-taking. The result is a lightweight but production-minded foundation for a modern rehearsal tool—private, responsive, and designed around the emotional rhythm of performance.",
