@@ -40,17 +40,6 @@ export const projectsRaw = [
     ]
   },
   {
-    "id": 10,
-    "title": "Visio Voice",
-    "description": "This thesis project investigates the challenges faced by blind and low-vision (BLV) individuals in using digital technologies, particularly focusing on the usability and accessibility of voice assistant technologies. The study aims to identify key problems experienced by BLV users, analyze the limitations and recent developments in voice assistant technology, and co-create a solution aimed at enhancing the usability of voice assistants for non-visual users. To achieve these objectives, a mixed-methods approach was employed, including a literature review, usability inspections, digital anthropology, as well as co-design sessions with Visio experts and prototype testing with BLV users to validate potential solutions.",
-    "description_html": "This thesis project investigates the challenges faced by blind and low-vision (BLV) individuals in using digital technologies, particularly focusing on the usability and accessibility of voice assistant technologies. The study aims to identify key problems experienced by BLV users, analyze the limitations and recent developments in voice assistant technology, and co-create a solution aimed at enhancing the usability of voice assistants for non-visual users. To achieve these objectives, a mixed-methods approach was employed, including a literature review, usability inspections, digital anthropology, as well as co-design sessions with Visio experts and prototype testing with BLV users to validate potential solutions.<br/> <br/> <h1>View summarized project report here:</h1> <br/> <iframe src='https://nbujwalvdcjefepwnyky.supabase.co/storage/v1/object/public/assets/docs/FinalProjectReportKK_compressed.pdf' width='100%' height='500'></iframe>  <br/><br/>Project Showcase (Audio):  <br/><br/><audio controls width='100%' src='https://nbujwalvdcjefepwnyky.supabase.co/storage/v1/object/public/assets/audio/ProjectShowcase.mp3'></audio>",
-    "type": ["UXD", "multimodal"],
-    "year": "2024",
-    "images": [
-      "https://nbujwalvdcjefepwnyky.supabase.co/storage/v1/object/public/assets/images/visio1.jpg",
-    ]
-  },
-  {
     "id": 17,
     "title": "ROJDA",
     "description": "ROJDA – In Light of Memory is an exhibition by the human rights organization HÁWAR.help. It is part of the Yazidi Community Archive, supported by the German Federal Foreign Office, and presents Yazidi life before, during and after the 2014 genocide through photography and survivors' voices. Paul Bieri was the exhibition's main designer and shaped its overall design. My contribution was the web component for the exhibition's video showcase. I built it to present the video material within the exhibition's wider design.",
@@ -67,6 +56,17 @@ export const projectsRaw = [
     ],
     "images": [
       "https://nbujwalvdcjefepwnyky.supabase.co/storage/v1/object/public/assets/images/64.png"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Visio Voice",
+    "description": "This thesis project investigates the challenges faced by blind and low-vision (BLV) individuals in using digital technologies, particularly focusing on the usability and accessibility of voice assistant technologies. The study aims to identify key problems experienced by BLV users, analyze the limitations and recent developments in voice assistant technology, and co-create a solution aimed at enhancing the usability of voice assistants for non-visual users. To achieve these objectives, a mixed-methods approach was employed, including a literature review, usability inspections, digital anthropology, as well as co-design sessions with Visio experts and prototype testing with BLV users to validate potential solutions.",
+    "description_html": "This thesis project investigates the challenges faced by blind and low-vision (BLV) individuals in using digital technologies, particularly focusing on the usability and accessibility of voice assistant technologies. The study aims to identify key problems experienced by BLV users, analyze the limitations and recent developments in voice assistant technology, and co-create a solution aimed at enhancing the usability of voice assistants for non-visual users. To achieve these objectives, a mixed-methods approach was employed, including a literature review, usability inspections, digital anthropology, as well as co-design sessions with Visio experts and prototype testing with BLV users to validate potential solutions.<br/> <br/> <h1>View summarized project report here:</h1> <br/> <iframe src='https://nbujwalvdcjefepwnyky.supabase.co/storage/v1/object/public/assets/docs/FinalProjectReportKK_compressed.pdf' width='100%' height='500'></iframe>  <br/><br/>Project Showcase (Audio):  <br/><br/><audio controls width='100%' src='https://nbujwalvdcjefepwnyky.supabase.co/storage/v1/object/public/assets/audio/ProjectShowcase.mp3'></audio>",
+    "type": ["UXD", "multimodal"],
+    "year": "2024",
+    "images": [
+      "https://nbujwalvdcjefepwnyky.supabase.co/storage/v1/object/public/assets/images/visio1.jpg",
     ]
   },
   {
